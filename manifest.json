@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "FileToPDF — Local PDF Studio",
+  "short_name": "FileToPDF",
+  "description": "100% private, on-device PDF toolkit in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F4F7",
+  "theme_color": "#F2F4F7",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
